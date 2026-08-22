@@ -1,0 +1,6 @@
+this is not a syslog line at all
+12345
+Jan 15 kali-vm sshd[1234]: missing time field
+Jan 15 10:30:00 kali-vm
+Jan 99 10:30:00 kali-vm sshd[1234]: invalid day of month
+Jan 15 25:99:99 kali-vm sshd[1234]: invalid time of day

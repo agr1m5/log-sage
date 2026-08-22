@@ -1,0 +1,9 @@
+Jan 15 08:12:03 kali-vm sshd[1001]: Accepted publickey for alice from 10.0.0.5 port 52344 ssh2: RSA SHA256:abcd1234efgh5678
+Jan 15 08:12:10 kali-vm sshd[1001]: pam_unix(sshd:session): session opened for user alice(uid=1000) by (uid=0)
+Jan 15 09:45:22 kali-vm sudo:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt-get update
+Jan 15 09:45:40 kali-vm sudo:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Jan 15 10:02:11 kali-vm sshd[1050]: Accepted password for bob from 10.0.0.8 port 41022 ssh2
+Jan 15 10:02:12 kali-vm sshd[1050]: pam_unix(sshd:session): session opened for user bob(uid=1001) by (uid=0)
+Jan 15 12:30:00 kali-vm passwd[1200]: pam_unix(passwd:chauthtok): password changed for bob
+Jan 15 14:05:33 kali-vm useradd[1300]: new user: name=charlie, UID=1002, GID=1002, home=/home/charlie, shell=/bin/bash
+Jan 15 18:20:00 kali-vm sshd[1001]: pam_unix(sshd:session): session closed for user alice

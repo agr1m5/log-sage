@@ -1,0 +1,19 @@
+Jan 17 22:01:00 kali-vm sshd[3001]: Failed password for admin from 192.168.1.50 port 51001 ssh2
+Jan 17 22:01:04 kali-vm sshd[3002]: Failed password for admin from 192.168.1.50 port 51002 ssh2
+Jan 17 22:01:08 kali-vm sshd[3003]: Failed password for admin from 192.168.1.50 port 51003 ssh2
+Jan 17 22:01:12 kali-vm sshd[3004]: Failed password for admin from 192.168.1.50 port 51004 ssh2
+Jan 17 22:01:16 kali-vm sshd[3005]: Failed password for admin from 192.168.1.50 port 51005 ssh2
+Jan 17 22:01:20 kali-vm sshd[3006]: Failed password for admin from 192.168.1.50 port 51006 ssh2
+Jan 17 22:01:24 kali-vm sshd[3007]: Failed password for admin from 192.168.1.50 port 51007 ssh2
+Jan 17 22:01:28 kali-vm sshd[3008]: Failed password for admin from 192.168.1.50 port 51008 ssh2
+Jan 17 22:01:32 kali-vm sshd[3009]: Failed password for admin from 192.168.1.50 port 51009 ssh2
+Jan 17 22:01:36 kali-vm sshd[3010]: Failed password for admin from 192.168.1.50 port 51010 ssh2
+Jan 17 22:01:40 kali-vm sshd[3011]: Failed password for admin from 192.168.1.50 port 51011 ssh2
+Jan 17 22:01:44 kali-vm sshd[3012]: Failed password for admin from 192.168.1.50 port 51012 ssh2
+Jan 17 22:01:48 kali-vm sshd[3013]: Failed password for admin from 192.168.1.50 port 51013 ssh2
+Jan 17 22:01:52 kali-vm sshd[3014]: Failed password for admin from 192.168.1.50 port 51014 ssh2
+Jan 17 22:01:56 kali-vm sshd[3015]: Failed password for admin from 192.168.1.50 port 51015 ssh2
+Jan 17 22:02:00 kali-vm sshd[3016]: Failed password for admin from 192.168.1.50 port 51016 ssh2
+Jan 17 22:02:04 kali-vm sshd[3017]: Failed password for admin from 192.168.1.50 port 51017 ssh2
+Jan 17 22:02:08 kali-vm sshd[3018]: Accepted password for admin from 192.168.1.50 port 51018 ssh2
+Jan 17 22:02:08 kali-vm sshd[3018]: pam_unix(sshd:session): session opened for user admin(uid=0) by (uid=0)

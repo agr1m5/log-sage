@@ -1,0 +1,6 @@
+Jan 16 03:14:01 kali-vm sshd[2001]: Invalid user oracle from 203.0.113.7 port 39812
+Jan 16 03:14:01 kali-vm sshd[2001]: Failed password for invalid user oracle from 203.0.113.7 port 39812 ssh2
+Jan 16 03:14:05 kali-vm sshd[2002]: Failed password for admin from 203.0.113.7 port 39820 ssh2
+Jan 16 03:14:09 kali-vm sshd[2003]: Invalid user postgres from 203.0.113.7 port 39830
+Jan 16 03:14:09 kali-vm sshd[2003]: Failed password for invalid user postgres from 203.0.113.7 port 39830 ssh2
+Jan 16 03:14:15 kali-vm sshd[2004]: Failed password for root from 203.0.113.7 port 39840 ssh2

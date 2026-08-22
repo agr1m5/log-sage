@@ -1,0 +1,5 @@
+Jan 18 09:00:00 kali-vm sudo:   bob : TTY=pts/1 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Jan 18 09:00:15 kali-vm sudo:   bob : TTY=pts/1 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/sbin/useradd backdoor
+Jan 18 09:05:00 kali-vm sudo: pam_unix(sudo:auth): authentication failure; logname=mallory uid=1002 euid=0 tty=/dev/pts/2 ruser=mallory rhost=  user=mallory
+Jan 18 09:05:05 kali-vm sudo: pam_unix(sudo:auth): authentication failure; logname=mallory uid=1002 euid=0 tty=/dev/pts/2 ruser=mallory rhost=  user=mallory
+Jan 18 09:05:10 kali-vm sudo:   mallory : TTY=pts/2 ; PWD=/home/mallory ; USER=root ; COMMAND=/usr/bin/whoami
